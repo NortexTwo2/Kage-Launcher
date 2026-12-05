@@ -1,6 +1,6 @@
 #  Kage Launcher
 
-**A modern, minimalist, and fully customizable Minecraft launcher.**
+**A modern minimalist Minecraft launcher.**
 
 Kage Launcher is much more than an ordinary game launcher. Built on Electron with a stunning interface and Content Hub integration, it reinvents the Minecraft experience.
 
